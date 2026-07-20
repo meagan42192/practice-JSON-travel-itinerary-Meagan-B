@@ -1,0 +1,42 @@
+{
+  "tripName": "Europe Trip",
+  "traveler": {
+    "fullName": "Meagan Barfield",
+    "contact": {
+      "email": "meagan42192@gmail.com",
+      "phone": "314-706-2623"
+    }
+  },
+  "destinations": [
+    {
+      "locationName": "Italy",
+      "arrivalDate": "2026-10-20",
+      "departureDate": "2026-10-25",
+      "activities": [
+        {
+          "title": "Visit Trevi Fountain",
+          "time": "2026-10-21T21:42:00.000Z"
+        },
+        {
+          "title": "Amalfi Coast",
+          "time": "2026-10-23T15:00:31.000Z"
+        }
+      ]
+    },
+    {
+      "locationName": "Ireland",
+      "arrivalDate": "2026-10-25",
+      "departureDate": "2026-10-30",
+      "activities": [
+        {
+          "title": "Killarney National Park",
+          "time": "2026-10-26T19:00:31.000Z"
+        },
+        {
+          "title": "Blarney Castle",
+          "time": "2026-10-29T17:00:31.000Z"
+        }
+      ]
+    }
+  ]
+}

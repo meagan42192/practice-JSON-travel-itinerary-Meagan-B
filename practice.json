@@ -12,6 +12,10 @@
       "locationName": "Italy",
       "arrivalDate": "2026-10-20",
       "departureDate": "2026-10-25",
+      "transportation":[{
+        "mode": "Train",
+        "cost": 300
+      }],
       "activities": [
         {
           "title": "Visit Trevi Fountain",
@@ -23,10 +27,15 @@
         }
       ]
     },
+
     {
       "locationName": "Ireland",
       "arrivalDate": "2026-10-25",
       "departureDate": "2026-10-30",
+      "transportation":[{
+        "mode": "Boat",
+        "cost": 500
+      }],
       "activities": [
         {
           "title": "Killarney National Park",
@@ -35,7 +44,26 @@
         {
           "title": "Blarney Castle",
           "time": "2026-10-29T17:00:31.000Z"
+        },
+        {
+      "locationName": "France",
+      "arrivalDate": "2026-10-31",
+      "departureDate": "2026-11-5",
+      "transportation":[{
+        "mode": "Flight",
+        "cost": 1000
+      }],
+      "activities": [
+        {
+          "title": "Eiffle Tower",
+          "time": "2026-10-31T21:42:00.000Z"
+        },
+        {
+          "title": "Place du Trocadéro",
+          "time": "2026-11-03T15:00:31.000Z"
         }
+      ]
+    },
       ]
     }
   ]
